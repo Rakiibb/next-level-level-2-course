@@ -1,10 +1,1 @@
-[
-            {
-                "id" : 1,
-                "name" : "Product1"
-            },
-             {
-                "id" : 2,
-                "name" : "Product2"
-            }
-        ]
+[{"id":1,"name":"Product1"},{"id":2,"name":"Product2"},{"id":1796578566070,"name":"producr-3"}]

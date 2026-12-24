@@ -1,4 +1,4 @@
-export interface productType {
+export interface IProduct {
     id : number,
     name : string
 }
